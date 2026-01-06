@@ -1,0 +1,173 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+audio_capture
+duplex_audio_capture
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+.env
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ML Models and Data
+models/*.bin
+models/*.gguf
+models/*.onnx
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.pb
+*.safetensors
+
+# Audio files (keep examples, ignore generated)
+output/
+test_audio/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+!test_results/*.wav
+!test_results/*.mp3
+
+# Transcripts and Reports (keep structure, ignore content)
+output/*/
+!output/.gitkeep
+*.md
+!README.md
+!ARCHITECTURE.md
+!cpp/README.md
+*.txt
+!requirements.txt
+!*.txt
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# Configuration overrides
+config/local_*.yaml
+config/user_*.yaml
+!config/summary_prompt.yaml
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compilation databases
+compile_commands.json
+
+# Test results
+test_results/output/
+test_results/logs/
+test_results/temp/
+
+# Jupyter notebooks
+*.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+
+# Hugging Face
+.cache/huggingface/
+
+# Ollama
+.ollama/
+
+# System audio recordings
+system_audio_*.wav
+monitor_*.wav
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Profiling
+*.prof
+*.profile
+
+# Coverage
+coverage/
+.coverage
+htmlcov/
+*.gcov
+*.gcda
+*.gcno
+
+# Documentation build
+docs/_build/
+docs/build/
+
+# Local development
+local/
+dev/
+personal/
+
+# Audio processing artifacts
+*.srt
+*.vtt
+*.json
+!config/*.json
+
+# Whisper specific
+*.whisper
+whisper_cache/
+
+# PulseAudio
+.pulse/
+pulse-cookie
+
+# Auto-generated files
+auto_*
+generated_*
+temp_*
+
