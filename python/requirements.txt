@@ -1,10 +1,20 @@
-pywhispercpp>=1.0.0
+# Основные зависимости для транскрипции
+pywhispercpp>=1.0.0  # Быстрый локальный Whisper
+openai-whisper>=20231117  # OpenAI Whisper (лучшая точность)
+vosk>=0.3.45  # Офлайн транскрипция
+openai>=1.0.0  # OpenAI API для облачной транскрипции
+
+# Стандартные библиотеки (обычно уже установлены)
 pathlib
 argparse
 logging
 datetime
+
+# ML и обработка данных
 torch>=1.12.0
 transformers>=4.30.0
+
+# Утилиты
 requests>=2.28.0
 PyYAML>=6.0
 
